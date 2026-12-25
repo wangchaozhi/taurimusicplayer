@@ -8,7 +8,7 @@
 
 [![Stars](https://img.shields.io/github/stars/wangchaozhi/tauri-music-player?style=flat&color=f59e0b)](https://github.com/wangchaozhi/tauri-music-player/stargazers)
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[简体中文](README.md) | [English](README.en.md) | **日本語**
 
 </div>
 
